@@ -9,7 +9,6 @@ Ural Federal University student who want to improve programming skills.
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/csharp.webp" width="50"> 
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/500px-Python-logo-notext.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="50"> 
   <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" width="50">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Visual_Studio_Icon_2022.svg/3840px-Visual_Studio_Icon_2022.svg.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail" width="50">
 </div>
 
 ##
